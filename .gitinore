@@ -1,0 +1,8 @@
+# raw data belong to FCLAB
+FC1_FC2_Excel.zip
+pemfc_data/
+pemfc_results.zip
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
