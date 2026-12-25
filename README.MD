@@ -1,6 +1,6 @@
 # What degrades in a PEM fuel cell?
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/pemfc-degradation-cross-check/blob/main/pemfc_degradation_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Huzaifaahmad001/pemfc-degradation-cross-check/blob/main/pemfc_degradation_colab.ipynb)
 
 Do polarization curves, impedance spectra (EIS) and the long-term voltage
 record tell the same ageing story? Two 5-cell PEM fuel-cell stacks
